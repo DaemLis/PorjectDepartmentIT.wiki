@@ -1,1 +1,1 @@
-Now i told you now use my programm
+Now i told you how use my programm
